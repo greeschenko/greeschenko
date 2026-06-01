@@ -1,16 +1,27 @@
 ## Hi there 👋
 
-<!--
-**greeschenko/greeschenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder of systems, ideas and occasionally myself.
 
-Here are some ideas to get you started:
+For the last 12+ years I've been designing and operating transactional platforms, backend services and infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🇺🇦 Helped build and evolve marketplace platforms integrated with Ukraine's state electronic auction ecosystem.
+
+Current interests:
+
+* Distributed systems
+* Event-driven architecture
+* Trading automation
+* AI-powered productivity and time management
+* AI-powered data collection
+* Open source Go projects
+* Vim9 plugin development
+
+Outside of work:
+
+* 🎾 Tennis
+* 🏃 Running
+* 📚 Philosophy
+* 🤖 Robotics and engineering projects
+
+> There is nothing more permanent than a temporary solution that works.
+
