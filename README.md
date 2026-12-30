@@ -30,8 +30,4 @@ National Technical University of Ukraine "Igor Sikorsky Kyiv Polytechnic Institu
 
 🎾 Tennis • 🏃 Running • 📚 Philosophy • 🤖 Robotics and engineering projects
 
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/aleks-hryshchenko-77226015a/) • [greeschenko@gmail.com](mailto:greeschenko@gmail.com)
-
 > There is nothing more permanent than a temporary solution that works.
